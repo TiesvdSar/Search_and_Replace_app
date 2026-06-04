@@ -287,7 +287,7 @@ class MassReplaceApp:
         old_idx, new_idx = self._find_csv_columns(header)
         data_rows = rows[1:] if old_idx is not None else rows
 
-        if old_idx is None:
+        if old_idx is None or new_idx is None:
             old_idx, new_idx = 0, 1
 
         for row in data_rows:
@@ -373,7 +373,7 @@ class MassReplaceApp:
         total_count = 0
         for old, new in mappings:
             pattern = self._make_pattern(old)
-            new_content, n = pattern.subn(new, content)
+            new_content, n = pattern.subn(lambda m: new, content)
             total_count += n
             content = new_content
 

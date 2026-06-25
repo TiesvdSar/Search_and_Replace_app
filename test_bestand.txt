@@ -1,0 +1,18 @@
+Dit is een testbestand voor de Massa Replace app.
+
+Ik heb een appel gegeten.
+De hond blaft in de tuin.
+Ik woon in Nederland.
+Ik ga op mijn fiets naar school.
+Goedemorgen, hoe gaat het?
+
+Enkele extra gevallen:
+- Een appel per dag houdt de dokter weg.
+- De hond en de kat zijn vrienden.
+- Nederland is een mooi land.
+- De fiets staat buiten.
+
+Deze woorden moeten NIET veranderd worden (als "Heel woord" aan staat):
+- appelmoes (bevat 'appel')
+- honderd (bevat 'hond')
+- fietspad (bevat 'fiets')
